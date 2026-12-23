@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 2.698,
+  "time": 2.104,
   "errors": [],
   "tasks": [
     {
@@ -53,13 +53,13 @@
         "scheme": "file",
         "title": "Vítimas de Homicídio Consumado",
         "stats": {
-          "hash": "bd5a1436cc44e3b0f48e36737d5049f5",
-          "bytes": 12935746,
+          "hash": "f189d56988ca442a66066e35ed741982",
+          "bytes": 13389281,
           "fields": 8,
-          "rows": 149275
+          "rows": 152687
         }
       },
-      "time": 2.687,
+      "time": 2.096,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -81,16 +81,46 @@
         "unique-error"
       ],
       "partial": false,
-      "errors": [],
+      "errors": [
+        {
+          "label": "vitimas",
+          "fieldName": "registros",
+          "fieldNumber": 1,
+          "fieldPosition": 1,
+          "labels": [
+            "vitimas",
+            "natureza",
+            "municipio",
+            "cod_ibge",
+            "mes",
+            "ano_fato",
+            "risp",
+            "rmbh"
+          ],
+          "rowPositions": [
+            1
+          ],
+          "code": "incorrect-label",
+          "name": "Incorrect Label",
+          "tags": [
+            "#table",
+            "#header",
+            "#label"
+          ],
+          "note": "",
+          "message": "Label \"vitimas\" in field registros at position \"1\" does not match the field name in the schema",
+          "description": "One of the data source header does not match the field name defined in the schema."
+        }
+      ],
       "stats": {
-        "errors": 0
+        "errors": 1
       },
-      "valid": true
+      "valid": false
     }
   ],
   "stats": {
-    "errors": 0,
+    "errors": 1,
     "tasks": 1
   },
-  "valid": true
+  "valid": false
 }
